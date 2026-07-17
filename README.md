@@ -181,6 +181,20 @@ Or upload the PDF directly from the Swagger UI available at:
 http://127.0.0.1:8000/docs
 ```
 
+## Sample Bank Statements
+
+The repository includes sample bank statement PDFs for testing.
+
+```text
+samples/
+├── sample_statement1.pdf
+├── sample_statement2.pdf
+└── sample_statement3.pdf
+```
+
+These sample PDFs can be uploaded directly through the FastAPI Swagger UI or by using the API endpoint.
+
+
 ## Sample Response
 
 ```json
