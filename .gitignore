@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+venv/
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# History
+history/*
+!history/.gitkeep
+
+# Logs
+*.log
+logs/*
+!logs/.gitkeep
+
+# Images
+images/*
+!images/.gitkeep
+
+# Output
+output/*
+!output/.gitkeep
+
+# Input PDFs
+input/*.pdf
+!input/.gitkeep
+
+# OS Files
+.DS_Store
+Thumbs.db
