@@ -267,7 +267,3 @@ Return JSON Response
 ## Author
 
 **Yash Prajapati**
-
-Python Development Internship Project
-
-GitHub: https://github.com/yashprajapati03
